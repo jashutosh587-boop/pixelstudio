@@ -1,6 +1,4 @@
-
 User-agent: *
 Allow: /
 
-Sitemap: https://pixelstudio-55.vercel.app/sitemap.xml
-
+Sitemap: https://pixelstudio-6awl.vercel.app/sitemap.xml
